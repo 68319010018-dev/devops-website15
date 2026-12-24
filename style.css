@@ -1,0 +1,94 @@
+
+/* ตั้งค่าพื้นฐาน */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #444;
+    text-align: center;
+}
+
+/* ส่วนหัวเว็บไซต์ */
+body > h2 {
+    background: linear-gradient(120deg, #e879ad, #a64d91);
+    color: white;
+    padding: 35px 15px 10px;
+    font-size: 25px;
+}
+
+/* ข้อความใต้หัวเว็บไซต์ */
+body > h2 + p {
+    background: linear-gradient(120deg, #e879ad, #a64d91);
+    color: white;
+    padding: 10px 15px 35px;
+    font-size: 13px;
+}
+
+/* หัวข้อแต่ละส่วน */
+h3 {
+    color: #b94f8b;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+/* ส่วนเกี่ยวกับแผนกวิชา */
+body > h3:first-of-type {
+    padding-top: 35px;
+}
+
+body > h3:first-of-type + p {
+    padding: 0 15px 40px;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* ส่วนหลักสูตร */
+body > h3:nth-of-type(2) {
+    background-color: #fff4fa;
+    padding-top: 35px;
+    margin-bottom: 0;
+}
+
+/* รายการหลักสูตร */
+ul {
+    background-color: #fff4fa;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 25px 15px 40px;
+    flex-wrap: wrap;
+}
+
+/* กล่องหลักสูตร */
+li {
+    background-color: white;
+    width: 220px;
+    min-height: 130px;
+    padding: 30px 15px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(190, 90, 140, 0.18);
+    color: #a64d91;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+/* เอฟเฟกต์เมื่อนำเมาส์ไปวาง */
+li:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(190, 90, 140, 0.3);
+}
+
+/* ส่วนท้ายเว็บไซต์ */
+body > p:last-child {
+    background-color: #49304f;
+    color: white;
+    padding: 30px 15px;
+    font-size: 13px;
+    line-height: 1.8;
+}
